@@ -1,5 +1,6 @@
 // app/page.tsx
 import Hero from '@/components/Hero'
+import BookNowForm from '@/components/BookNowForm'
 import Pricing from '@/components/Pricing'
 import Facilities from '@/components/Facilities'
 import Gallery from '@/components/Gallery'
@@ -13,6 +14,7 @@ export default function Home() {
   return (
     <div className="min-h-screen">
       <Hero />
+      <BookNowForm />
       <Pricing />
       <Facilities />
       <Gallery />

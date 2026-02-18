@@ -54,6 +54,9 @@ export default function Navbar() {
               <a href="#emi" className="text-gray-700 hover:text-primary-600 transition-colors">
                 EMI Options
               </a>
+              <a href="#book-now" className="text-gray-700 hover:text-primary-600 transition-colors">
+                Book Now
+              </a>
               <a href="#contact" className="btn-primary">
                 Contact Us
               </a>
@@ -123,6 +126,13 @@ export default function Navbar() {
                   className="text-sm text-gray-700 hover:text-primary-600 transition-colors py-1"
                 >
                   EMI Options
+                </a>
+                <a
+                  href="#book-now"
+                  onClick={() => setIsOpen(false)}
+                  className="text-sm text-gray-700 hover:text-primary-600 transition-colors py-1"
+                >
+                  Book Now
                 </a>
                 <a
                   href="#contact"
