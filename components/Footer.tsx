@@ -43,7 +43,7 @@ export default function Footer() {
           <div>
             <h4 className="text-lg font-semibold text-white mb-4">Contact</h4>
             <ul className="space-y-2 text-gray-400">
-              <li>Email: <a href="mailto:rajib25394@gmail.com" className="hover:text-white transition-colors">rajib25394@gmail.com</a></li>
+              <li>Email: <a href="mailto:ecovillagejoka@gmail.com" className="hover:text-white transition-colors">ecovillagejoka@gmail.com</a></li>
               <li>Phone: <a href="tel:+918981413377" className="hover:text-white transition-colors">+91 89814 13377</a></li>
               <li>Address: Joka Swaminarayan Temple</li>
             </ul>

@@ -80,10 +80,10 @@ export default function ContactForm() {
                   Email
                 </h3>
                 <a 
-                  href="mailto:rajib25394@gmail.com" 
+                  href="mailto:ecovillagejoka@gmail.com" 
                   className="text-sm md:text-base text-gray-600 hover:text-accent-600 transition-colors break-all"
                 >
-                  rajib25394@gmail.com
+                  ecovillagejoka@gmail.com
                 </a>
               </div>
             </div>
